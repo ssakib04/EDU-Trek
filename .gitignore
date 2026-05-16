@@ -1,0 +1,6 @@
+.DS_Store
+.env
+api/.env
+node_modules/
+*.log
+js/config.js
