@@ -3,4 +3,3 @@
 api/.env
 node_modules/
 *.log
-js/config.js

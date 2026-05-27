@@ -13,16 +13,22 @@
 </head>
 <body>
 
-  <nav class="navbar scrolled">
+  <nav class="navbar">
+    <a href="index.html" class="navbar__logo" aria-label="EDU Trek Travel Home">
+      <span class="navbar__logo-badge">
+        <img src="assets/logo.png" alt="EDU Trek Travel">
+      </span>
+    </a>
     <div class="navbar__inner container">
-      <a href="index.html" class="navbar__logo"><img src="assets/logo.png" alt="EDU Trek Travel"></a>
-      <button class="navbar__toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
       <ul class="navbar__links">
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="register.html" class="navbar__cta active">Register</a></li>
+        <li><a href="register.html" class="navbar__cta">Register</a></li>
       </ul>
     </div>
   </nav>
@@ -144,5 +150,6 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/register.js"></script>
+  <script src="js/chatbot.js"></script>
 </body>
 </html>

@@ -13,14 +13,20 @@
 </head>
 <body>
 
-  <nav class="navbar scrolled">
+  <nav class="navbar">
+    <a href="index.html" class="navbar__logo" aria-label="EDU Trek Travel Home">
+      <span class="navbar__logo-badge">
+        <img src="assets/logo.png" alt="EDU Trek Travel">
+      </span>
+    </a>
     <div class="navbar__inner container">
-      <a href="index.html" class="navbar__logo"><img src="assets/logo.png" alt="EDU Trek Travel"></a>
-      <button class="navbar__toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
       <ul class="navbar__links">
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="register.html" class="navbar__cta">Register</a></li>
       </ul>
@@ -51,7 +57,7 @@
 
       <div class="grid-3">
         <article class="portfolio-item reveal" data-category="education">
-          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80" alt="Melbourne University">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80q=80" alt="Melbourne University">
           <div class="portfolio-item__overlay">
             <span class="portfolio-item__tag">Study Abroad</span>
             <h3>Melbourne, Australia</h3>
@@ -75,7 +81,7 @@
           </div>
         </article>
         <article class="portfolio-item reveal" data-category="travel">
-          <img src="https://images.unsplash.com/photo-1537996196221-45c8d4a8a2c6?w=600&q=80" alt="Bali">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900https://images.unsplash.com/photo-1537996196221-45c8d4a8a2c6?w=600&q=80q=80" alt="Bali">
           <div class="portfolio-item__overlay">
             <span class="portfolio-item__tag">Travel</span>
             <h3>Bali, Indonesia</h3>
@@ -157,6 +163,7 @@
           <ul>
             <li>Dhaka, Bangladesh</li>
             <li><a href="mailto:info@edutrek.com">info@edutrek.com</a></li>
+            <li><a href="tel:+8801000000000">+880 1XXX-XXXXXX</a></li>
           </ul>
         </div>
       </div>
@@ -166,5 +173,6 @@
 
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
 </body>
 </html>

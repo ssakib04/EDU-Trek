@@ -12,6 +12,30 @@
     const splash = document.getElementById('intro-splash');
     if (!splash) return;
 
+    // Briefly cycle through services/site functions during splash
+    const linesEl = splash.querySelector('[data-intro-lines]');
+    const items = [
+      'Study Abroad Consultancy',
+      'Visa & Documentation',
+      'Travel Packages & Ticketing',
+      'Free Consultation',
+      'Register & Pay (bKash)',
+      'Browse Portfolio & Contact Us',
+    ];
+    let i = 0;
+    if (linesEl) {
+      linesEl.textContent = items[0];
+      const interval = setInterval(() => {
+        i = (i + 1) % items.length;
+        linesEl.classList.remove('intro-splash__lines--in');
+        // force reflow for animation restart
+        void linesEl.offsetWidth;
+        linesEl.textContent = items[i];
+        linesEl.classList.add('intro-splash__lines--in');
+      }, 420);
+      setTimeout(() => clearInterval(interval), 2600);
+    }
+
     if (sessionStorage.getItem(INTRO_KEY)) {
       splash.remove();
       return;
@@ -65,6 +89,8 @@
       const href = a.getAttribute('href');
       if (href === currentPage || (currentPage === '' && href === 'index.html')) {
         a.classList.add('active');
+      } else {
+        a.classList.remove('active');
       }
     });
   }
@@ -148,11 +174,88 @@
     counters.forEach((c) => observer.observe(c));
   }
 
+  // ——— Smooth scroll animations ———
+  function initSmoothScroll() {
+    const links = document.querySelectorAll('a[href^="#"]');
+    links.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    });
+  }
+
+  // ——— Enhanced button hover effects ———
+  function initButtonHovers() {
+    const buttons = document.querySelectorAll('.btn');
+    buttons.forEach((btn) => {
+      btn.addEventListener('mouseenter', function() {
+        this.style.transition = 'all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1)';
+      });
+    });
+  }
+
+  // ——— Card entrance animations ———
+  function initCardAnimations() {
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.animation = 'cardEntrance 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards';
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+    cards.forEach((card) => observer.observe(card));
+  }
+
+  // ——— Inject card entrance keyframes ———
+  function injectStyleKeyframes() {
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes cardEntrance {
+        0% {
+          opacity: 0;
+          transform: translateY(30px) scale(0.95);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
+  // ——— Enhanced page transition ———
+  function initPageTransitions() {
+    // Fade in on page load
+    document.body.style.opacity = '0';
+    setTimeout(() => {
+      document.body.style.transition = 'opacity 0.6s ease';
+      document.body.style.opacity = '1';
+    }, 50);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    injectStyleKeyframes();
+    initPageTransitions();
     initIntroSplash();
     initNavbar();
     initReveal();
     initPortfolioFilter();
     initCounters();
+    initSmoothScroll();
+    initButtonHovers();
+    initCardAnimations();
   });
 })();

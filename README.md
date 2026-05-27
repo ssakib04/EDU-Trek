@@ -15,7 +15,7 @@ A modern, responsive multi-page website for EDU Trek — study abroad consultanc
 ## Quick Start
 
 1. Open the folder in VS Code / Cursor
-2. Replace `assets/logo.svg` with your company logo (PNG/SVG)
+2. Replace `assets/logo.png` with your company logo (PNG/SVG)
 3. Edit `js/config.js` with your settings
 4. Preview with Live Server or any static server:
 
@@ -96,19 +96,19 @@ EDU Trek/
 │   ├── config.js      ← Your settings
 │   ├── main.js        ← UI & animations
 │   └── register.js    ← Form + payment flow
-├── assets/logo.svg    ← Replace with your logo
+├── assets/logo.png    ← Replace with your logo
 └── api/               ← bKash backend (when ready)
 ```
 
 ## Logo
 
-Replace `assets/logo.svg` with your uploaded logo. If using PNG:
+Replace `assets/logo.png` with your uploaded logo.
 
 ```html
-<img src="assets/logo.png" alt="EDU Trek">
+<img src="assets/logo.png" alt="EDU Trek Travel">
 ```
 
-Update all pages or search-replace `assets/logo.svg`.
+Update all pages if you change the logo filename.
 
 ---
 
