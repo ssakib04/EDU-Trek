@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="EDU Trek — Premium travel and education consultancy. Study abroad, visa guidance, and unforgettable journeys.">
+  <title>EDU Trek | Travel & Education Consultancy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+
+<body class="page-home">
+
+  <div id="intro-splash" class="intro-splash" aria-hidden="true">
+    <div class="intro-splash__logo-duo">
+      <img src="assets/L1.png" alt="">
+      <img src="assets/L2.png" alt="EDU Trek Travel">
+    </div>
+    <p class="intro-splash__tagline">Your Vision, Our Direction</p>
+    <p class="intro-splash__lines intro-splash__lines--in" data-intro-lines>Study Abroad Consultancy</p>
+    <p class="intro-splash__text">Loading your journey</p>
+    <div class="intro-splash__bar">
+      <div class="intro-splash__bar-fill"></div>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html" class="navbar__logo" aria-label="EDU Trek Travel Home">
+      <img src="assets/L1.png" alt="" class="navbar__logo-part navbar__logo-part--l1" width="52" height="52">
+      <img src="assets/L2.png" alt="EDU Trek Travel" class="navbar__logo-part navbar__logo-part--l2" height="38">
+    </a>
+    <div class="navbar__inner container">
+      <button class="navbar__toggle" aria-label="Toggle menu" type="button">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="register.html" class="navbar__cta">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- First viewport: hero headline (left/top) + pathway (right) -->
+    <section class="hero-frame" id="hero-frame" aria-label="Welcome">
+      <div class="hero-frame__surface reveal">
+        <div class="hero-frame__grid">
+          <div class="hero-frame__intro">
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              Your Trusted Education Partner
+            </div>
+            <h1 class="hero__title hero-frame__title">
+              Your Future Starts<br>
+              <em>Right Here.</em>
+            </h1>
+            <p class="hero__text">
+              Expert guidance for study abroad, visa assistance, and career counselling — with real support from start
+              to finish.
+            </p>
+            <div class="hero__actions">
+              <a href="register.html" class="btn btn--primary">Register Now</a>
+              <a href="contact.html" class="btn btn--secondary">Free Consultation</a>
+            </div>
+            <div class="hero-frame__stats hero__stats">
+              <div class="hero__stat">
+                <strong data-count="500" data-suffix="+">0</strong>
+                <span>Courses &amp; Pathways</span>
+              </div>
+              <div class="hero__stat">
+                <strong data-count="15" data-suffix="+">0</strong>
+                <span>Countries</span>
+              </div>
+              <div class="hero__stat">
+                <strong data-count="98" data-suffix="%">0</strong>
+                <span>Satisfaction</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-frame__pathway journey-pathway" id="journey-pathway" aria-labelledby="pathway-heading">
+            <div class="journey-pathway__head">
+              <span class="section__label">Start Here</span>
+              <h2 id="pathway-heading">What do you need today?</h2>
+              <p>Tap your goal — we&rsquo;ll guide you to the right place.</p>
+            </div>
+            <div class="journey-pathway__grid journey-pathway__grid--compact">
+              <button type="button" class="pathway-card pathway-card--compact" data-pathway="study">
+                <span class="pathway-card__icon">&#127891;</span>
+                <span class="pathway-card__text">
+                  <span class="pathway-card__title">Study abroad</span>
+                  <span class="pathway-card__desc">Programs &amp; destinations</span>
+                </span>
+                <span class="pathway-card__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+              <button type="button" class="pathway-card pathway-card--compact" data-pathway="visa">
+                <span class="pathway-card__icon pathway-card__icon--teal">&#128203;</span>
+                <span class="pathway-card__text">
+                  <span class="pathway-card__title">Visa assistance</span>
+                  <span class="pathway-card__desc">Docs &amp; applications</span>
+                </span>
+                <span class="pathway-card__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+              <button type="button" class="pathway-card pathway-card--compact" data-pathway="travel">
+                <span class="pathway-card__icon pathway-card__icon--gold">&#9992;</span>
+                <span class="pathway-card__text">
+                  <span class="pathway-card__title">Travel packages</span>
+                  <span class="pathway-card__desc">Tours &amp; getaways</span>
+                </span>
+                <span class="pathway-card__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+              <button type="button" class="pathway-card pathway-card--compact" data-pathway="register">
+                <span class="pathway-card__icon">&#128221;</span>
+                <span class="pathway-card__text">
+                  <span class="pathway-card__title">Register &amp; pay</span>
+                  <span class="pathway-card__desc">bKash fee</span>
+                </span>
+                <span class="pathway-card__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+              <button type="button" class="pathway-card pathway-card--compact" data-pathway="stories">
+                <span class="pathway-card__icon pathway-card__icon--gold">&#11088;</span>
+                <span class="pathway-card__text">
+                  <span class="pathway-card__title">Success stories</span>
+                  <span class="pathway-card__desc">Real outcomes</span>
+                </span>
+                <span class="pathway-card__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+              <button type="button" class="pathway-card pathway-card--compact" data-pathway="consult">
+                <span class="pathway-card__icon pathway-card__icon--teal">&#128172;</span>
+                <span class="pathway-card__text">
+                  <span class="pathway-card__title">Free consultation</span>
+                  <span class="pathway-card__desc">Talk to us</span>
+                </span>
+                <span class="pathway-card__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Path finder & search — below first frame -->
+    <div class="floating-deck" id="path-finder-section">
+      <div class="floating-deck__surface reveal">
+        <p class="floating-deck__label">Your command centre</p>
+        <div class="hero-tools">
+          <form class="hero__search" role="search" onsubmit="return false;">
+            <input type="search" id="hero-search" placeholder="Search destinations or programs…" aria-label="Search">
+            <button type="button" id="hero-search-btn" aria-label="Search">&#128269;</button>
+          </form>
+          <aside class="hero__panel" id="path-finder" aria-label="Study path finder">
+            <p class="hero__panel-title">Find your path</p>
+            <h3>Explore your ideal study journey</h3>
+            <div class="path-finder__steps" aria-hidden="true">
+              <span class="path-finder__step-dot is-active" data-pf-dot="0"></span>
+              <span class="path-finder__step-dot" data-pf-dot="1"></span>
+              <span class="path-finder__step-dot" data-pf-dot="2"></span>
+            </div>
+            <p class="path-finder__label" id="path-finder-label">Step 1 — Choose a region</p>
+            <div class="path-finder__chips" id="path-finder-chips"></div>
+            <div class="path-finder__result" id="path-finder-result">
+              Select a region to see recommended focus areas and next steps.
+            </div>
+            <a href="register.html" id="path-finder-cta" class="btn btn--outline btn--sm"
+              style="margin-top: 1rem; width: 100%;">Get matched with a counsellor</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust-bar">
+      <div class="container trust-bar__inner">
+        <div class="trust-bar__item"><span class="trust-bar__icon">&#10003;</span> Certified Counsellors</div>
+        <div class="trust-bar__item"><span class="trust-bar__icon">&#10003;</span> Free Consultation</div>
+        <div class="trust-bar__item"><span class="trust-bar__icon">&#10003;</span> Visa &amp; Documentation</div>
+        <div class="trust-bar__item"><span class="trust-bar__icon">&#10003;</span> Premium Travel Packages</div>
+      </div>
+    </div>
+
+    <section class="home-section">
+      <div class="container">
+        <div class="text-center mb-4 reveal section-head">
+          <span class="section__label">What We Offer</span>
+          <h2 class="section__title">Everything You Need in One Place</h2>
+          <p class="section__subtitle">Expert consultancy for education abroad and premium travel planning.</p>
+        </div>
+        <div class="grid-4 mt-4">
+          <article class="card card--premium reveal">
+            <div class="card__body">
+              <div class="card__icon card__icon--blue">&#127891;</div>
+              <h3 class="card__title">Study Abroad</h3>
+              <p class="card__text">University selection, applications, SOP guidance, and visa support.</p>
+            </div>
+          </article>
+          <article class="card card--premium reveal">
+            <div class="card__body">
+              <div class="card__icon card__icon--purple">&#9992;</div>
+              <h3 class="card__title">Travel Packages</h3>
+              <p class="card__text">Curated tours and travel experiences worldwide.</p>
+            </div>
+          </article>
+          <article class="card card--premium reveal">
+            <div class="card__body">
+              <div class="card__icon card__icon--orange">&#128203;</div>
+              <h3 class="card__title">Visa Assistance</h3>
+              <p class="card__text">End-to-end documentation and interview preparation.</p>
+            </div>
+          </article>
+          <article class="card card--premium reveal">
+            <div class="card__body">
+              <div class="card__icon card__icon--green">&#128172;</div>
+              <h3 class="card__title">Free Consultation</h3>
+              <p class="card__text">Certified counsellors who guide you with confidence.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--warm">
+      <div class="container reveal">
+        <blockquote class="quote-block">
+          &ldquo;Imagine arriving abroad knowing you&rsquo;ve made the right decision. That&rsquo;s the confidence we
+          build from day one.&rdquo;
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="partners-strip reveal">
+      <div class="container">
+        <p class="partners-strip__label">Trusted pathways worldwide</p>
+        <div class="partners-strip__logos">
+          <span>AUSTRALIA</span><span>&bull;</span>
+          <span>UNITED KINGDOM</span><span>&bull;</span>
+          <span>CANADA</span><span>&bull;</span>
+          <span>USA</span><span>&bull;</span>
+          <span>EUROPE</span><span>&bull;</span>
+          <span>MALAYSIA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--alt">
+      <div class="container">
+        <div class="text-center mb-4 reveal section-head">
+          <span class="section__label">How It Works</span>
+          <h2 class="section__title">From Dreaming to Doing</h2>
+          <p class="section__subtitle">In 3 simple steps — we support you at every stage.</p>
+        </div>
+        <div class="steps reveal">
+          <div class="step" data-step="1">
+            <h3>Discover</h3>
+            <p>Explore your best-fit programs with our course discovery guidance.</p>
+          </div>
+          <div class="step" data-step="2">
+            <h3>Connect</h3>
+            <p>Talk to a certified counsellor who knows the system inside out.</p>
+          </div>
+          <div class="step" data-step="3">
+            <h3>Apply</h3>
+            <p>We support you through admission and visa success.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs carousel -->
+    <section class="home-section" id="programs-carousel">
+      <div class="container">
+        <div class="text-center mb-4 reveal section-head">
+          <span class="section__label">Top Programs</span>
+          <h2 class="section__title">Find Your Ideal Study Path</h2>
+          <p class="section__subtitle">Choose an area to explore courses and careers.</p>
+        </div>
+        <div class="premium-carousel reveal" data-carousel data-speed="48" data-visible="3">
+          <button type="button" class="premium-carousel__nav premium-carousel__prev"
+            aria-label="Previous">&#8592;</button>
+          <div class="premium-carousel__viewport">
+            <div class="premium-carousel__track">
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80"
+                      alt="Computer Science" loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Computer Science</h3>
+                    <p class="card__text">Tech careers and AI innovation.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img
+                      src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80" alt="Business"
+                      loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Business Administration</h3>
+                    <p class="card__text">Global business management.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img
+                      src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=600&q=80" alt="Engineering"
+                      loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Engineering</h3>
+                    <p class="card__text">Cutting-edge programs worldwide.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img
+                      src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80" alt="Health"
+                      loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Health &amp; Nursing</h3>
+                    <p class="card__text">In-demand healthcare pathways.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img
+                      src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=80" alt="Law"
+                      loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Law &amp; Humanities</h3>
+                    <p class="card__text">Policy, law, and social sciences.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img
+                      src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" alt="Hospitality"
+                      loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Hospitality &amp; Tourism</h3>
+                    <p class="card__text">Hotels, events, and travel industry.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img">
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Creative Arts & Design"
+                      loading="lazy">
+                  </div>
+                  <div class="card__body">
+                    <h3 class="card__title">Creative Arts &amp; Design</h3>
+                    <p class="card__text">Visual, media, and design fields.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="premium-carousel__slide">
+                <article class="card">
+                  <div class="card__img"><img
+                      src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="Education"
+                      loading="lazy"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Education &amp; Teaching</h3>
+                    <p class="card__text">Shape the next generation.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="premium-carousel__nav premium-carousel__next" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section--alt">
+      <div class="container">
+        <div class="about-split reveal">
+          <div>
+            <span class="section__label">Events &amp; Fairs</span>
+            <h2 class="section__title">Join Us at Upcoming Events</h2>
+            <p class="mb-3">Meet counsellors and plan your future — in person or online.</p>
+            <div style="display:flex;flex-direction:column;gap:0.75rem">
+              <a href="portfolio.html?filter=events" class="event-card">
+                <div class="event-card__date"><strong>15</strong><span>Jun</span></div>
+                <div>
+                  <h3 style="font-size:1rem;margin-bottom:0.2rem">Study Abroad Fair</h3>
+                  <p style="font-size:0.88rem">Dhaka — 200+ attendees</p>
+                </div>
+              </a>
+              <a href="portfolio.html?filter=events" class="event-card">
+                <div class="event-card__date"><strong>22</strong><span>Jul</span></div>
+                <div>
+                  <h3 style="font-size:1rem;margin-bottom:0.2rem">Visa Workshop</h3>
+                  <p style="font-size:0.88rem">Documentation &amp; prep tips</p>
+                </div>
+              </a>
+            </div>
+            <button type="button" class="btn btn--outline btn--sm mt-4" data-pathway="events">View all events</button>
+          </div>
+          <div class="about-split__img">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80" alt="Education fair"
+              loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <div class="container section--contrast section--dark trust-grid reveal">
+        <div>
+          <span class="section__label" style="color:#fcd9b8">Why EDU Trek</span>
+          <h2 class="section__title">Why Students &amp; Families Trust Us</h2>
+          <p class="mb-3">Ethical guidance, personalized support, and end-to-end service.</p>
+          <ul class="trust-list">
+            <li>Find courses that match your dreams</li>
+            <li>Compare top universities worldwide</li>
+            <li>Expert counselling for every decision</li>
+            <li>Stay on track with deadlines</li>
+          </ul>
+          <button type="button" class="btn btn--primary mt-4" data-pathway="about">About our team</button>
+        </div>
+        <div class="trust-stats">
+          <div class="trust-stat"><strong data-count="10" data-suffix="+">0</strong><span>Years experience</span></div>
+          <div class="trust-stat"><strong data-count="500" data-suffix="+">0</strong><span>Students guided</span></div>
+          <div class="trust-stat"><strong data-count="15" data-suffix="+">0</strong><span>Countries</span></div>
+          <div class="trust-stat"><strong>Free</strong><span>Initial consultation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials carousel -->
+    <section class="home-section home-section--warm" id="testimonials-carousel">
+      <div class="container">
+        <div class="text-center mb-4 reveal section-head">
+          <span class="section__label">Testimonials</span>
+          <h2 class="section__title">Their Journeys Started Here</h2>
+          <p class="section__subtitle">Just like yours can — hear from students and travellers we&rsquo;ve supported.
+          </p>
+        </div>
+        <div class="premium-carousel reveal" data-carousel data-speed="48" data-visible="3">
+          <button type="button" class="premium-carousel__nav premium-carousel__prev"
+            aria-label="Previous">&#8592;</button>
+          <div class="premium-carousel__viewport">
+            <div class="premium-carousel__track">
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;EDU Trek made my study abroad dream a reality — with me every
+                    step.&rdquo;</p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Sarah Ahmed</p>
+                      <p class="testimonial__role">Melbourne</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;Our family tour was perfectly organized — amazing memories.&rdquo;
+                  </p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Karim Hassan</p>
+                      <p class="testimonial__role">Travel Client</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;Professional, transparent, and genuinely caring.&rdquo;</p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Nadia Rahman</p>
+                      <p class="testimonial__role">Toronto</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;Trust from first meeting to visa grant — honest guidance
+                    throughout.&rdquo;</p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Rahim Uddin</p>
+                      <p class="testimonial__role">London</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;Visa granted in record time — couldn&rsquo;t have done it without
+                    EDU Trek.&rdquo;</p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Faysol Ahmed</p>
+                      <p class="testimonial__role">Sydney</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;They treated us like family — always helpful, always there.&rdquo;
+                  </p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Jesmin Ahmed</p>
+                      <p class="testimonial__role">Student</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;Smooth process from course selection to departure — highly
+                    recommend.&rdquo;</p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Saikat Tanvir</p>
+                      <p class="testimonial__role">Canada</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+              <div class="premium-carousel__slide">
+                <blockquote class="testimonial">
+                  <p class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                  <p class="testimonial__text">&ldquo;Best agency for going abroad — efficient and keeps every
+                    promise.&rdquo;</p>
+                  <footer class="testimonial__author">
+                    <img class="testimonial__avatar"
+                      src="https://images.unsplash.com/photo-1506794778202-cad84cf45f2d?w=96&q=80" alt=""
+                      loading="lazy">
+                    <div>
+                      <p class="testimonial__name">Isfaar Chowdhury</p>
+                      <p class="testimonial__role">Australia</p>
+                    </div>
+                  </footer>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="premium-carousel__nav premium-carousel__next" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <div class="container reveal">
+        <div class="cta-banner">
+          <h2>Ready to Begin Your Journey?</h2>
+          <p>Register today or book a free consultation with our certified counsellors.</p>
+          <div class="cta-banner__actions">
+            <a href="register.html" class="btn btn--white">Register Now</a>
+            <a href="contact.html" class="btn btn--secondary">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/L1.png" alt="" style="width:48px;height:auto;margin-bottom:0.75rem">
+          <p>Your trusted partner for study abroad consultancy and premium travel experiences.</p>
+          <div class="footer__social">
+            <a href="https://web.facebook.com/Edutrektravel" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/company/edu-trek-travel/about/?viewAsMember=true" target="_blank"
+              rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.48 1s2.5 1.12 2.5 2.5zM.5 8h4V24h-4V8zm7 0h3.83v2.19h.05c.53-1.01 1.84-2.19 3.79-2.19 4.05 0 4.8 2.67 4.8 6.14V24h-4v-7.01c0-1.67-.03-3.82-2.33-3.82-2.33 0-2.69 1.82-2.69 3.7V24h-4V8z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="about.html">Study Abroad</a></li>
+            <li><a href="about.html">Travel Packages</a></li>
+            <li><a href="about.html">Visa Assistance</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Dhaka, Bangladesh</li>
+            <li><a href="mailto:info@edutrek.com">info@edutrek.com</a></li>
+            <li><a href="tel:+8801000000000">+880 1XXX-XXXXXX</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 EDU Trek. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/ambient-bg.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/pathway.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+
+</html>
