@@ -363,13 +363,11 @@ main,
 }
 
 .hero-frame {
-  min-height: calc(100vh - var(--nav-h) - 1.5rem);
-  min-height: calc(100dvh - var(--nav-h) - 1.5rem);
   display: flex;
   align-items: flex-start;
-  padding: 0.15rem 1.25rem 1.5rem;
+  padding: 0.15rem 1.25rem 2rem;
   max-width: 1240px;
-  margin: 0 auto;
+  margin: 0 auto 3rem;
   position: relative;
 }
 
