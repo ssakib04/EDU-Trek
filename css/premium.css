@@ -1566,3 +1566,120 @@ main,
     padding: 1.5rem 1rem 1rem;
   }
 }
+
+/* ============================================
+   Mobile: disable heavy ambient animations
+   to prevent flashing / GPU rendering issues
+   ============================================ */
+@media (max-width: 768px) {
+  /* Kill the spinning mesh gradient — main cause of flashing */
+  .ambient-bg__mesh,
+  .ambient-bg__mesh--2 {
+    animation: none !important;
+    opacity: 0.3;
+    filter: blur(60px);
+  }
+
+  /* Simplify orb animations — use a gentle fade instead of movement */
+  .ambient-bg__orb {
+    animation: none !important;
+    filter: blur(90px);
+    opacity: 0.35;
+  }
+
+  .ambient-bg--vivid .ambient-bg__orb {
+    animation: none !important;
+    opacity: 0.45;
+    filter: blur(80px);
+  }
+
+  /* Disable ring expand animation */
+  .ambient-bg__ring {
+    animation: none !important;
+    opacity: 0.3;
+  }
+
+  /* Disable arc flow animation */
+  .ambient-bg__arc {
+    animation: none !important;
+  }
+
+  /* Reduce sparkles on mobile */
+  .ambient-bg__sparkle {
+    animation-duration: 8s !important;
+    opacity: 0.5;
+  }
+
+  /* Reduce dots animation intensity */
+  .ambient-bg__dot {
+    animation-duration: 20s !important;
+    opacity: 0.25 !important;
+  }
+
+  /* Simplify the hero border glow — reduce animation to static */
+  .hero-frame__surface::before {
+    animation: none !important;
+    background-position: 0% 50%;
+  }
+
+  /* Reduce floating deck rainbow bar animation */
+  .floating-deck__surface::before {
+    animation-duration: 16s;
+  }
+}
+
+/* Even more aggressive for small phones */
+@media (max-width: 480px) {
+  /* Hide extra orbs entirely on small phones */
+  .ambient-bg__orb--5,
+  .ambient-bg__orb--6 {
+    display: none;
+  }
+
+  /* Hide rings on small phones */
+  .ambient-bg__ring {
+    display: none;
+  }
+
+  /* Hide sparkles on small phones */
+  .ambient-bg__sparkle {
+    display: none;
+  }
+
+  /* Reduce mesh to very subtle static bg */
+  .ambient-bg__mesh,
+  .ambient-bg__mesh--2 {
+    opacity: 0.15;
+    filter: blur(80px);
+  }
+}
+
+/* Respect prefers-reduced-motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .ambient-bg__mesh,
+  .ambient-bg__mesh--2,
+  .ambient-bg__orb,
+  .ambient-bg__ring,
+  .ambient-bg__arc,
+  .ambient-bg__dot,
+  .ambient-bg__sparkle {
+    animation: none !important;
+  }
+
+  .hero-frame__surface::before {
+    animation: none !important;
+  }
+
+  .floating-deck__surface::before {
+    animation: none !important;
+  }
+
+  .pathway-card {
+    transition: none;
+  }
+
+  .card,
+  .btn {
+    transition: none;
+  }
+}

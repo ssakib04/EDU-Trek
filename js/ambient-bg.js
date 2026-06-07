@@ -35,7 +35,9 @@
 
     const dotsHost = layer.querySelector('.ambient-bg__dots');
     const sparkHost = layer.querySelector('.ambient-bg__sparkles');
-    const count = window.matchMedia('(max-width: 768px)').matches ? 24 : 48;
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const count = prefersReducedMotion ? 0 : (isMobile ? 12 : 48);
 
     for (let i = 0; i < count; i++) {
       const d = document.createElement('span');
@@ -49,8 +51,9 @@
       dotsHost.appendChild(d);
     }
 
-    if (isHome) {
-      for (let i = 0; i < 12; i++) {
+    if (isHome && !prefersReducedMotion) {
+      const sparkleCount = isMobile ? 4 : 12;
+      for (let i = 0; i < sparkleCount; i++) {
         const s = document.createElement('span');
         s.className = 'ambient-bg__sparkle';
         s.style.cssText = `
