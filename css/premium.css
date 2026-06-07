@@ -373,12 +373,12 @@ main,
 
 .hero-frame__surface {
   width: 100%;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(6px);
+  background: linear-gradient(135deg, rgba(191, 219, 254, 0.6) 0%, rgba(253, 230, 138, 0.5) 45%, rgba(251, 207, 232, 0.6) 100%);
+  backdrop-filter: blur(16px);
   border-radius: 28px;
   padding: clamp(1.25rem, 3vw, 2.25rem);
   box-shadow: var(--shadow-deck);
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.45);
   position: relative;
   overflow: hidden;
 }
