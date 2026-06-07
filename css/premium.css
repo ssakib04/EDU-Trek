@@ -668,7 +668,7 @@ main,
 
 /* Standalone journey (if used elsewhere) */
 .journey-pathway:not(.hero-frame__pathway) {
-  max-width: 1180px;
+  max-width: 1400px;
   margin: 0 auto 1.5rem;
   padding: 0 1.25rem;
 }
@@ -811,7 +811,7 @@ main,
 }
 
 .floating-deck {
-  max-width: 1180px;
+  max-width: 1400px;
   margin: 1rem auto 2rem;
   padding: 0 1.25rem;
 }
@@ -1106,7 +1106,7 @@ main,
 }
 
 .page-header__inner {
-  max-width: 1180px;
+  max-width: 1400px;
   margin-inline: auto;
   padding: 0 1.25rem;
 }
@@ -1149,7 +1149,7 @@ main,
 
 /* Inner pages content panel */
 .page-panel {
-  max-width: 1180px;
+  max-width: 1400px;
   margin: 0 auto 2rem;
   padding: 0 1.25rem;
 }
@@ -1292,7 +1292,7 @@ main,
   background: linear-gradient(135deg, #eff6ff 0%, #fdf4ff 50%, #ecfdf5 100%) !important;
   border-radius: var(--radius-lg);
   margin-inline: auto;
-  max-width: 1180px;
+  max-width: 1400px;
   padding: 2.5rem clamp(1.25rem, 3vw, 2rem);
   box-shadow: var(--shadow-card);
   border: 2px solid rgba(167, 139, 250, 0.25);
@@ -1302,7 +1302,7 @@ main,
 .page-home .section--dark {
   background: linear-gradient(135deg, #dbeafe 0%, #e9d5ff 40%, #a7f3d0 100%) !important;
   border-radius: var(--radius-lg);
-  max-width: 1180px;
+  max-width: 1400px;
   margin-inline: auto;
   padding: 2.5rem clamp(1.25rem, 3vw, 2rem);
   border: 2px solid rgba(96, 165, 250, 0.3);
@@ -1334,7 +1334,7 @@ main,
 }
 
 .page-home .cta-banner {
-  max-width: 1180px;
+  max-width: 1400px;
   margin-inline: auto;
 }
 

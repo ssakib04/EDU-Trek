@@ -90,7 +90,7 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.35rem); }
 p { color: var(--color-muted); }
 
 .container {
-  width: min(1200px, 100% - 2.5rem);
+  width: min(1400px, 100% - 3rem);
   margin-inline: auto;
 }
 
