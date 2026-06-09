@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,14 @@
   <title>Register | EDU Trek</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/premium.css">
   <link rel="icon" href="assets/logo.png" type="image/png">
 </head>
+
 <body>
 
   <nav class="navbar">
@@ -42,104 +46,114 @@
     </div>
   </header>
 
-  <div class="page-panel"><div class="page-panel__surface">
-  <section class="section" style="padding-top:0">
-    <div class="container form-section">
-      <div class="text-center mb-4 reveal">
-        <span class="section__label">Get Started</span>
-        <h2 class="section__title">Begin Your Journey</h2>
-        <p class="section__subtitle">Fill in your details, complete payment via bKash, and our team will reach out within 24 hours.</p>
-      </div>
-
-      <div id="registration-success" class="form-card reveal mb-3" hidden style="text-align: center; border: 2px solid var(--success);">
-        <h3 style="color: var(--success); margin-bottom: 0.5rem;">Registration Complete!</h3>
-        <p>Thank you for registering. Our counsellors will contact you soon.</p>
-      </div>
-
-      <div class="form-card reveal">
-        <form id="registration-form" novalidate>
-          <div class="form-grid">
-            <div class="form-group">
-              <label for="full_name">Full Name <span class="required">*</span></label>
-              <input type="text" id="full_name" name="full_name" required placeholder="Your full name">
-            </div>
-            <div class="form-group">
-              <label for="email">Email <span class="required">*</span></label>
-              <input type="email" id="email" name="email" required placeholder="you@email.com">
-            </div>
-            <div class="form-group">
-              <label for="phone">Phone (bKash number) <span class="required">*</span></label>
-              <input type="tel" id="phone" name="phone" required placeholder="01XXXXXXXXX" pattern="01[0-9]{9}">
-            </div>
-            <div class="form-group">
-              <label for="service_type">Service Type <span class="required">*</span></label>
-              <select id="service_type" name="service_type" required>
-                <option value="">Select a service</option>
-                <option value="study_abroad">Study Abroad Consultancy</option>
-                <option value="travel">Travel Package</option>
-                <option value="visa">Visa Assistance</option>
-                <option value="both">Study + Travel</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="destination">Preferred Destination</label>
-              <input type="text" id="destination" name="destination" placeholder="e.g. Australia, UK, Canada">
-            </div>
-            <div class="form-group">
-              <label for="education_level">Education Level</label>
-              <select id="education_level" name="education_level">
-                <option value="">Select level</option>
-                <option value="hsc">HSC / A-Level</option>
-                <option value="bachelor">Bachelor's</option>
-                <option value="master">Master's</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-            <div class="form-group form-group--full">
-              <label for="message">Tell Us About Your Goals</label>
-              <textarea id="message" name="message" placeholder="Share your plans, preferred intake, budget range, or any questions…"></textarea>
-            </div>
+  <div class="page-panel">
+    <div class="page-panel__surface">
+      <section class="section" style="padding-top:0">
+        <div class="container form-section">
+          <div class="text-center mb-4 reveal">
+            <span class="section__label">Get Started</span>
+            <h2 class="section__title">Begin Your Journey</h2>
+            <p class="section__subtitle">Fill in your details, complete payment via bKash, and our team will reach out
+              within 24 hours.</p>
           </div>
 
-          <div class="payment-panel">
-            <div class="payment-panel__header">
-              <svg class="payment-panel__logo" viewBox="0 0 80 32" xmlns="http://www.w3.org/2000/svg" aria-label="bKash">
-                <rect width="80" height="32" rx="6" fill="#e2136e"/>
-                <text x="40" y="21" text-anchor="middle" fill="white" font-family="system-ui" font-weight="700" font-size="14">bKash</text>
-              </svg>
-              <div>
-                <h3>Registration Fee</h3>
-                <p style="font-size: 0.9rem;">Pay securely to confirm your registration</p>
+          <div id="registration-success" class="form-card reveal mb-3" hidden
+            style="text-align: center; border: 2px solid var(--success);">
+            <h3 style="color: var(--success); margin-bottom: 0.5rem;">Registration Complete!</h3>
+            <p>Thank you for registering. Our counsellors will contact you soon.</p>
+          </div>
+
+          <div class="form-card reveal">
+            <form id="registration-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="full_name">Full Name <span class="required">*</span></label>
+                  <input type="text" id="full_name" name="full_name" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email <span class="required">*</span></label>
+                  <input type="email" id="email" name="email" required placeholder="you@email.com">
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone (bKash number) <span class="required">*</span></label>
+                  <input type="tel" id="phone" name="phone" required placeholder="01XXXXXXXXX" pattern="01[0-9]{9}">
+                </div>
+                <div class="form-group">
+                  <label for="service_type">Service Type <span class="required">*</span></label>
+                  <select id="service_type" name="service_type" required>
+                    <option value="">Select a service</option>
+                    <option value="study_abroad">Study Abroad Consultancy</option>
+                    <option value="travel">Travel Package</option>
+                    <option value="visa">Visa Assistance</option>
+                    <option value="both">Study + Travel</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="destination">Preferred Destination</label>
+                  <input type="text" id="destination" name="destination" placeholder="e.g. Australia, UK, Canada">
+                </div>
+                <div class="form-group">
+                  <label for="education_level">Education Level</label>
+                  <select id="education_level" name="education_level">
+                    <option value="">Select level</option>
+                    <option value="hsc">HSC / A-Level</option>
+                    <option value="bachelor">Bachelor's</option>
+                    <option value="master">Master's</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group form-group--full">
+                  <label for="message">Tell Us About Your Goals</label>
+                  <textarea id="message" name="message"
+                    placeholder="Share your plans, preferred intake, budget range, or any questions…"></textarea>
+                </div>
               </div>
-            </div>
 
-            <div class="payment-steps">
-              <div class="payment-step active" data-step="0">1. Fill Form</div>
-              <div class="payment-step" data-step="1">2. Pay bKash</div>
-              <div class="payment-step" data-step="2">3. Confirm</div>
-              <div class="payment-step" data-step="3">4. Done</div>
-            </div>
+              <div class="payment-panel">
+                <div class="payment-panel__header">
+                  <svg class="payment-panel__logo" viewBox="0 0 80 32" xmlns="http://www.w3.org/2000/svg"
+                    aria-label="bKash">
+                    <rect width="80" height="32" rx="6" fill="#e2136e" />
+                    <text x="40" y="21" text-anchor="middle" fill="white" font-family="system-ui" font-weight="700"
+                      font-size="14">bKash</text>
+                  </svg>
+                  <div>
+                    <h3>Registration Fee</h3>
+                    <p style="font-size: 0.9rem;">Pay securely to confirm your registration</p>
+                  </div>
+                </div>
 
-            <p class="payment-panel__amount" id="payment-amount">৳500</p>
-            <div id="payment-status" class="payment-status" role="status"></div>
+                <div class="payment-steps">
+                  <div class="payment-step active" data-step="0">1. Fill Form</div>
+                  <div class="payment-step" data-step="1">2. Pay bKash</div>
+                  <div class="payment-step" data-step="2">3. Confirm</div>
+                  <div class="payment-step" data-step="3">4. Done</div>
+                </div>
 
-            <button type="button" id="btn-pay-bkash" class="btn btn--bkash" style="width: 100%; margin-bottom: 1rem;">
-              Pay with bKash
-            </button>
+                <p class="payment-panel__amount" id="payment-amount">৳500</p>
+                <div id="payment-status" class="payment-status" role="status"></div>
 
-            <button type="submit" id="btn-submit-registration" class="btn btn--primary" style="width: 100%;" disabled>
-              Submit Registration
-            </button>
+                <button type="button" id="btn-pay-bkash" class="btn btn--bkash"
+                  style="width: 100%; margin-bottom: 1rem;">
+                  Pay with bKash
+                </button>
 
-            <p class="hint" style="margin-top: 1rem; text-align: center;">
-              Complete bKash payment first, then submit. Demo mode is active until merchant credentials are added in <code>js/config.js</code>.
-            </p>
+                <button type="submit" id="btn-submit-registration" class="btn btn--primary" style="width: 100%;"
+                  disabled>
+                  Submit Registration
+                </button>
+
+                <p class="hint" style="margin-top: 1rem; text-align: center;">
+                  Complete bKash payment first, then submit. Demo mode is active until merchant credentials are added in
+                  <code>js/config.js</code>.
+                </p>
+              </div>
+            </form>
           </div>
-        </form>
-      </div>
+        </div>
+      </section>
     </div>
-  </section>
-  </div></div>
+  </div>
 
   <footer class="footer">
     <div class="container">
@@ -155,4 +169,5 @@
   <script src="js/register.js"></script>
   <script src="js/chatbot.js"></script>
 </body>
+
 </html>
