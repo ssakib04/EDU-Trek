@@ -337,50 +337,62 @@ ul {
 .navbar__links {
   display: flex;
   align-items: center;
-  gap: 0.15rem;
+  gap: 0.35rem;
+  flex-wrap: nowrap;
+}
+
+.navbar__links li {
+  display: flex;
+  flex: 0 0 auto;
 }
 
 .navbar__links a {
-  padding: 0.5rem 1rem;
-  font-size: 0.92rem;
+  display: inline-block;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.9rem;
   font-weight: 500;
+  line-height: 1.2;
   color: rgba(255, 255, 255, 0.88);
-  border-radius: var(--radius-sm);
-  transition: var(--transition);
+  border-radius: 6px;
+  box-shadow: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .navbar__links a:hover {
   color: var(--gold-light);
-  background: rgba(181, 137, 71, 0.12);
+  background: rgba(181, 137, 71, 0.18);
 }
 
 .navbar__links a.active {
   color: var(--navy-deep);
   background: var(--gold);
   font-weight: 600;
+  border-radius: 6px;
+  box-shadow: none;
 }
 
 .navbar__cta {
-  margin-left: 0.5rem;
-  padding: 0.6rem 1.35rem !important;
-  background: var(--gradient-gold) !important;
+  margin-left: 0.25rem;
+  padding: 0.4rem 0.8rem !important;
+  background: var(--gold) !important;
   color: var(--navy-deep) !important;
-  border-radius: 50px !important;
+  border-radius: 6px !important;
   font-weight: 700 !important;
-  box-shadow: var(--shadow-gold);
+  box-shadow: none !important;
 }
 
 .navbar__cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(181, 137, 71, 0.45);
+  transform: none;
+  box-shadow: none !important;
   color: var(--navy-deep) !important;
-  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%) !important;
+  background: var(--gold-light) !important;
 }
 
 .navbar__cta.active {
-  background: var(--white) !important;
-  color: var(--navy) !important;
-  box-shadow: none;
+  background: var(--gold) !important;
+  color: var(--navy-deep) !important;
+  box-shadow: none !important;
 }
 
 .navbar__toggle {
@@ -1503,7 +1515,7 @@ ul {
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
   .navbar__inner {
     padding-left: 7.5rem;
     padding-right: 1rem;
@@ -1511,56 +1523,73 @@ ul {
 
   .navbar__toggle {
     display: flex;
+    z-index: 1200;
   }
 
   .navbar__logo {
     top: 0.4rem;
     left: 0.5rem;
+    z-index: 1001;
   }
 
   .navbar__logo-badge {
-    width: 100px;
-    height: 100px;
+    width: 92px;
+    height: 92px;
     padding: 0;
   }
 
   .navbar__links {
     display: none;
-    position: fixed;
-    top: 0;
-    right: 0;
-    width: min(320px, 88vw);
-    height: 100vh;
-    height: 100dvh;
-    background: var(--navy-deep);
-    flex-direction: column;
-    align-items: stretch;
-    padding: 7.5rem 1.25rem 2rem;
-    box-shadow: -8px 0 32px rgba(0, 0, 0, 0.4);
-    border-left: 1px solid rgba(181, 137, 71, 0.25);
-    gap: 0.35rem;
-    z-index: 1000;
-    overflow-y: auto;
   }
 
   .navbar__links.open {
     display: flex;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    background: var(--navy-deep);
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 5.25rem 1.25rem 2rem;
+    gap: 0.75rem;
+    z-index: 1100;
+    overflow-y: auto;
+    box-shadow: none;
+    border: 0;
   }
 
-  .navbar__links a {
-    padding: 0.85rem 1rem;
-    font-size: 1.05rem;
-    color: rgba(255, 255, 255, 0.9);
+  .navbar__links.open li {
+    width: 100%;
+    display: block;
   }
 
-  .navbar__links a.active {
-    color: var(--navy-deep);
-  }
-
-  .navbar__cta {
-    margin-left: 0 !important;
-    margin-top: 0.5rem;
+  .navbar__links.open a,
+  .navbar__links.open .navbar__cta {
+    display: block;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0.85rem 1rem !important;
     text-align: center;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    background: transparent;
+  }
+
+  .navbar__links.open a.active,
+  .navbar__links.open .navbar__cta {
+    background: var(--gold) !important;
+    color: var(--navy-deep) !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar__inner {
+    padding-left: 7.5rem;
+    padding-right: 1rem;
   }
 
   .form-grid {
