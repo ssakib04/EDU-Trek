@@ -83,15 +83,18 @@
       });
     }
 
-    // Highlight active page
-    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    // Highlight only the page the visitor is on.
+    // Compare filenames so links like ../about.html still match about.html,
+    // and treat a directory URL (GitHub Pages /EDU-Trek/) as the homepage.
+    const pathName = (window.location.pathname.split('/').pop() || '').split('?')[0];
+    const currentPage = !pathName || !pathName.includes('.') ? 'index.html' : pathName.toLowerCase();
     links?.querySelectorAll('a').forEach((a) => {
-      const href = a.getAttribute('href');
-      if (href === currentPage || (currentPage === '' && href === 'index.html')) {
-        a.classList.add('active');
-      } else {
-        a.classList.remove('active');
-      }
+      const href = (a.getAttribute('href') || '').split('?')[0].split('#')[0];
+      if (/^(https?:|mailto:|tel:)/i.test(href)) return;
+      const hrefName = (href.split('/').pop() || '').toLowerCase();
+      const isHomeLink = hrefName === '' || hrefName === '.' || hrefName === 'index.html';
+      const isCurrent = hrefName === currentPage || (currentPage === 'index.html' && isHomeLink);
+      a.classList.toggle('active', isCurrent);
     });
   }
 
