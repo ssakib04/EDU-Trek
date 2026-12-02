@@ -354,9 +354,10 @@ ul {
   line-height: 1.2;
   color: rgba(255, 255, 255, 0.88);
   border-radius: 6px;
+  border: 1.5px solid transparent;
   box-shadow: none;
   white-space: nowrap;
-  transition: background 0.2s ease, color 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .navbar__links a:hover {
@@ -364,35 +365,41 @@ ul {
   background: rgba(181, 137, 71, 0.18);
 }
 
-.navbar__links a.active {
+/* Filled gold means "you are on this page" — only one link should match. */
+.navbar__links a.active,
+.navbar__links a.active:hover {
   color: var(--navy-deep);
   background: var(--gold);
+  border-color: var(--gold);
   font-weight: 600;
+}
+
+/* Register stays a button, but an outline — not the filled active state. */
+.navbar__links a.navbar__cta {
+  margin-left: 0.25rem;
+  padding: 0.4rem 0.8rem;
+  background: transparent;
+  color: var(--gold-light);
+  border-color: rgba(212, 168, 90, 0.9);
   border-radius: 6px;
+  font-weight: 700;
   box-shadow: none;
 }
 
-.navbar__cta {
-  margin-left: 0.25rem;
-  padding: 0.4rem 0.8rem !important;
-  background: var(--gold) !important;
-  color: var(--navy-deep) !important;
-  border-radius: 6px !important;
-  font-weight: 700 !important;
-  box-shadow: none !important;
-}
-
-.navbar__cta:hover {
+.navbar__links a.navbar__cta:hover {
   transform: none;
-  box-shadow: none !important;
-  color: var(--navy-deep) !important;
-  background: var(--gold-light) !important;
+  box-shadow: none;
+  color: var(--gold-light);
+  background: rgba(181, 137, 71, 0.16);
+  border-color: var(--gold-light);
 }
 
-.navbar__cta.active {
-  background: var(--gold) !important;
-  color: var(--navy-deep) !important;
-  box-shadow: none !important;
+.navbar__links a.navbar__cta.active,
+.navbar__links a.navbar__cta.active:hover {
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
+  box-shadow: none;
 }
 
 .navbar__toggle {
@@ -1568,21 +1575,46 @@ ul {
   }
 
   .navbar__links.open a,
-  .navbar__links.open .navbar__cta {
+  .navbar__links.open a.navbar__cta {
     display: block;
     width: 100%;
-    margin: 0 !important;
-    padding: 0.85rem 1rem !important;
+    margin: 0;
+    padding: 0.85rem 1rem;
     text-align: center;
-    border-radius: 8px !important;
-    box-shadow: none !important;
+    border-radius: 8px;
+    box-shadow: none;
     background: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    border-color: transparent;
+    font-weight: 500;
+  }
+
+  .navbar__links.open a:hover {
+    color: var(--gold-light);
+    background: rgba(181, 137, 71, 0.14);
+  }
+
+  /* Outline only — Register must not look selected unless it is the current page. */
+  .navbar__links.open a.navbar__cta:not(.active),
+  .navbar__links.open a.navbar__cta:not(.active):hover {
+    color: var(--gold-light);
+    background: transparent;
+    border-color: rgba(212, 168, 90, 0.75);
+    font-weight: 700;
+  }
+
+  .navbar__links.open a.navbar__cta:not(.active):hover {
+    background: rgba(181, 137, 71, 0.16);
   }
 
   .navbar__links.open a.active,
-  .navbar__links.open .navbar__cta {
-    background: var(--gold) !important;
-    color: var(--navy-deep) !important;
+  .navbar__links.open a.navbar__cta.active,
+  .navbar__links.open a.active:hover,
+  .navbar__links.open a.navbar__cta.active:hover {
+    background: var(--gold);
+    color: var(--navy-deep);
+    border-color: var(--gold);
+    font-weight: 600;
   }
 }
 
@@ -2167,5 +2199,286 @@ ul {
   100% {
     opacity: 1;
     transform: scale(1);
+  }
+}
+
+/* ——— Study destination cards (homepage) ——— */
+#destinations {
+  scroll-margin-top: 5.5rem;
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+.dest-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 210px;
+  aspect-ratio: 16 / 9;
+  border-radius: 22px;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(145deg, var(--navy-deep) 0%, var(--navy-mid) 58%, var(--gold-dark) 100%);
+  box-shadow: 0 10px 28px rgba(0, 26, 56, 0.16);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.35s ease;
+}
+
+.dest-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  transition: transform 0.6s ease;
+}
+
+.dest-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(0, 18, 40, 0.28) 0%, rgba(0, 18, 40, 0.38) 42%, rgba(0, 18, 40, 0.62) 100%);
+  transition: background 0.35s ease;
+}
+
+.dest-card__name {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  font-weight: 800;
+  font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+  letter-spacing: 0.01em;
+  text-align: center;
+  line-height: 1.15;
+  padding: 1.25rem;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+.dest-card__name::after {
+  content: '';
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin: 0.7rem auto 0;
+  border-radius: 99px;
+  background: var(--gold-light);
+  box-shadow: 0 0 12px rgba(212, 168, 90, 0.55);
+}
+
+.dest-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 42px rgba(0, 26, 56, 0.28);
+}
+
+.dest-card:hover img {
+  transform: scale(1.07);
+}
+
+.dest-card:hover::after {
+  background:
+    linear-gradient(180deg, rgba(0, 18, 40, 0.4) 0%, rgba(0, 26, 56, 0.48) 46%, rgba(0, 18, 40, 0.7) 100%);
+}
+
+.dest-card:focus-visible {
+  outline: 3px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+.dest-credit {
+  margin-top: 1.25rem;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--gray-light);
+}
+
+@media (min-width: 700px) {
+  .dest-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dest-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .dest-card {
+    min-height: 230px;
+  }
+}
+
+/* ——— Country pages ——— */
+.country-hero {
+  position: relative;
+  min-height: 68vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 8.5rem 0 3.5rem;
+  color: #fff;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.country-hero__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.country-hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.country-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 18, 40, 0.35) 0%, rgba(0, 26, 56, 0.55) 45%, rgba(0, 18, 40, 0.92) 100%);
+}
+
+.country-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.country-hero .country-hero__kicker {
+  display: inline-block;
+  margin-bottom: 0.85rem;
+  color: var(--gold-light);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  max-width: none;
+}
+
+.country-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 600;
+  line-height: 1.05;
+  margin-bottom: 0.9rem;
+}
+
+.country-hero p {
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 40rem;
+}
+
+.country-hero .country-hero__crumb {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: none;
+}
+
+.country-hero__crumb a:hover {
+  color: var(--gold-light);
+}
+
+@media (max-width: 700px) {
+  .country-hero {
+    min-height: 0;
+    padding: 7.25rem 0 2.5rem;
+  }
+}
+
+.country-note {
+  background: var(--bg-cream);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+  color: var(--gray);
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+}
+
+.country-lead {
+  font-size: 1.05rem;
+  color: var(--gray);
+  max-width: 46rem;
+  margin-bottom: 1rem;
+}
+
+.country-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.country-fact {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.4rem 1.45rem;
+  border-top: 3px solid var(--gold);
+  box-shadow: var(--shadow);
+}
+
+.country-fact h2 {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 0.45rem;
+}
+
+.country-fact p,
+.country-fact li {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+.country-fact ul {
+  list-style: disc;
+  padding-left: 1.15rem;
+}
+
+.country-fact li + li {
+  margin-top: 0.35rem;
+}
+
+.country-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.country-more a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  background: var(--white);
+  border: 1px solid rgba(181, 137, 71, 0.35);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.country-more a:hover {
+  background: var(--navy);
+  color: var(--gold-light);
+  border-color: var(--navy);
+}
+
+@media (min-width: 800px) {
+  .country-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .country-fact--wide {
+    grid-column: 1 / -1;
   }
 }

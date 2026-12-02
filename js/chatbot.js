@@ -44,11 +44,20 @@
       .trim();
   }
 
+  // Pages under /destinations/ (and GitHub Pages /EDU-Trek/) need a relative prefix.
+  function sitePrefix() {
+    const script = document.querySelector('script[src*="chatbot.js"]');
+    const src = script ? script.getAttribute('src') || '' : '';
+    return src.replace(/js\/chatbot\.js(?:\?.*)?$/, '');
+  }
+
+  const page = (file) => sitePrefix() + file;
+
   function routeAnswer(qRaw) {
     const q = normalize(qRaw);
 
     const go = (label, href) =>
-      `You can find this on the <a href="${href}">${label}</a> page.`;
+      `You can find this on the <a href="${page(href)}">${label}</a> page.`;
 
     // Contact
     if (q.includes('contact') || q.includes('email') || q.includes('phone') || q.includes('whatsapp')) {
@@ -69,7 +78,7 @@
     if (q.includes('register') || q.includes('apply') || q.includes('appointment') || q.includes('consultation')) {
       return `
         To register:
-        <br>1) Open <a href="register.html">Register</a>
+        <br>1) Open <a href="${page('register.html')}">Register</a>
         <br>2) Fill the form
         <br>3) Complete payment (bKash demo is currently enabled)
         <br>4) Submit — we’ll contact you within 24 hours.
